@@ -1,0 +1,20 @@
+{
+  "name": "io.github.Stason1985/brand-system",
+  "version": "0.1.0",
+  "description": "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени — и выдаёт tokens.json и tokens.css.",
+  "title": "Brand System — дизайн-токены бренда",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/brand-system/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "brand-system-spru",
+      "version": "0.1.0"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/brand-system/mcp"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/brand-system",
+  "description": "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени — и выдаёт tokens.json и tokens.css.",
+  "version": "0.1.0",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/brand-system/mcp",
+  "title": "Brand System — дизайн-токены бренда",
+  "repository": {
+    "url": "https://github.com/Stason1985/brand-system",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "brand-system-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/brand-system/mcp"
+    }
+  ]
+}

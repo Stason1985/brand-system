@@ -1,0 +1,25 @@
+{
+  "name": "brand-system",
+  "version": "0.1.0",
+  "description": "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени — и выдаёт tokens.json и tokens.css.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/brand-system",
+  "license": "MIT",
+  "keywords": [
+    "brand-system",
+    "design tokens",
+    "brand",
+    "palette",
+    "typography",
+    "css",
+    "дизайн-система",
+    "токены",
+    "палитра"
+  ],
+  "skills": [
+    "./skills/brand-system"
+  ]
+}

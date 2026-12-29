@@ -1,0 +1,40 @@
+{
+  "name": "brand-system-spru",
+  "version": "0.1.0",
+  "description": "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени — и выдаёт tokens.json и tokens.css.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "brand-system",
+    "design tokens",
+    "brand",
+    "palette",
+    "typography",
+    "css",
+    "дизайн-система",
+    "токены",
+    "палитра"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/brand-system/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/brand-system.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "brand-system-spru": "skills/brand-system/scripts/brand_system.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
