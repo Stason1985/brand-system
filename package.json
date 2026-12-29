@@ -1,6 +1,6 @@
 {
   "name": "brand-system-spru",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени — и выдаёт tokens.json и tokens.css.",
   "license": "MIT",
   "type": "module",
@@ -36,5 +36,6 @@
   "engines": {
     "node": ">=18"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/brand-system"
 }
