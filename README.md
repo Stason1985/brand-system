@@ -21,6 +21,12 @@ npx -y skills add Stason1985/brand-system
 - MCP: `https://spru-skills-mcp.spru.run/mcp/brand-system/mcp`
 - npm: `npx -y brand-system-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/brand-system/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `brand_system_run, brand_system_demo, brand_system_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
